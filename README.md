@@ -9,7 +9,7 @@ Information Science Engineering Student | Aspiring Software Engineer | Full Stac
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;Full+Stack+Development+Enthusiast;Java+%26+Python+Programmer;Exploring+Artificial+Intelligence;DSA+%26+Problem+Solving;Always+Learning+Something+New!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;Full+Stack+Development+Enthusiast;Java+%26+Programmer;Exploring+Artificial+Intelligence;DSA+%26+Problem+Solving;Always+Learning+Something+New!" />
 </p>
 
 <p align="center">
